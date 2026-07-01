@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR6j0156/v1
+canonical_location: https://kanripo.org/bkk/KR6j0156/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛頂尊勝陀羅尼真言
+  identifiers:
+    alt_id:
+    - T19n0974E
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0974E.xml
+    old_id: T19n0974E
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0156_000.yaml, hash: 'sha256:b3e57c023615d7833b5d896a3132cbbb87ed764bf5bb0fc2ca40e37bf71b7243'}
+  - {seq: 1, filename: KR6j0156_001.yaml, hash: 'sha256:baedfa9543e3ecaee6b1491c500664e87181fb358a67f495534edaf20a263909'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0156_001.markers.yaml, hash: 'sha256:2ca6a2cb8f9cdf9e08a4decb3ddd5339a40c49f1d62e6dfffd8f24b574c48070'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8990
+  label: 佛頂尊勝陀羅尼真言
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-1
+    span:
+    - body
+    - 531
+    - 531
+  label: 尊勝陀羅尼心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-2
+    span:
+    - body
+    - 550
+    - 550
+  label: 學念梵音法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-3
+    span:
+    - body
+    - 961
+    - 961
+  label: 畫像法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-4
+    span:
+    - body
+    - 1408
+    - 1408
+  label: 作尊勝壇法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-5
+    span:
+    - body
+    - 1952
+    - 1952
+  label: 尊勝念誦法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-6
+    span:
+    - body
+    - 5479
+    - 5479
+  label: 3 念誦尊勝別行法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0156_T_001-mulu-7
+    span:
+    - body
+    - 8245
+    - 8245
+  label: 金剛頂超勝三界經中文殊師利菩薩五字心真言
+  type: mulu
+  level: 1
+hash: sha256:e7a15786a962a1ea89b9e0dad64ab9c604c882ea84238163bc4cddc9116ffe4d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
