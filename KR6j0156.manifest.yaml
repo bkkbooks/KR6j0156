@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0156/v1
 canonical_location: https://kanripo.org/bkk/KR6j0156/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛頂尊勝陀羅尼真言
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0156_000.yaml, hash: 'sha256:b3e57c023615d7833b5d896a3132cbbb87ed764bf5bb0fc2ca40e37bf71b7243'}
-  - {seq: 1, filename: KR6j0156_001.yaml, hash: 'sha256:9b546776667c8ae04b07ac20d0f74751385fe1ac3e1f47915221d50e59264e1c'}
+  - {seq: 1, filename: KR6j0156_001.yaml, hash: 'sha256:484de69d0834a4782b26d045941a55f1ad41227faf50575c422db25bd368fb5b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0156_000.markers.yaml, hash: 'sha256:d9df37cb674c97339fee11d3786f0ec95d0b6328a07a0e6a2d74cb2dd7895c1e'}
-  - {seq: 1, role: markers, filename: assets/KR6j0156_001.markers.yaml, hash: 'sha256:52598a196c095d1d2e486a32c30083230e8ef0c84d1cf64b0c66e0c81b3f67b6'}
+  - {seq: 1, role: markers, filename: assets/KR6j0156_001.markers.yaml, hash: 'sha256:ba258a5c64b88ae963de46be7f8ce203eec703e4bc05593ac195ae32ce5e6bd9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -113,4 +113,7 @@ table_of_contents:
   label: 金剛頂超勝三界經中文殊師利菩薩五字心真言
   type: mulu
   level: 1
-hash: sha256:2cd7a51ae2039294ffa5ea37190cfac90ae8f6ebde8932fd7b44ca9055b9564f
+hash: sha256:60d4bb2cfb6e87ea3e6d0561035c70067ad0d48f4b78f3df238f352a105efcfb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
